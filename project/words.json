@@ -1,0 +1,386 @@
+[
+  {
+    "word": "Baru",
+    "start": 0.06,
+    "end": 0.198,
+    "beat_id": "B1"
+  },
+  {
+    "word": "lihat",
+    "start": 0.2068,
+    "end": 0.3792,
+    "beat_id": "B1"
+  },
+  {
+    "word": "orang",
+    "start": 0.3927,
+    "end": 0.5652,
+    "beat_id": "B1"
+  },
+  {
+    "word": "menguap,",
+    "start": 0.5787,
+    "end": 0.8546,
+    "beat_id": "B1"
+  },
+  {
+    "word": "mulutmu",
+    "start": 0.8823,
+    "end": 1.1237,
+    "beat_id": "B1"
+  },
+  {
+    "word": "ikut",
+    "start": 1.1466,
+    "end": 1.2846,
+    "beat_id": "B1"
+  },
+  {
+    "word": "terbuka.",
+    "start": 1.2934,
+    "end": 1.5693,
+    "beat_id": "B1"
+  },
+  {
+    "word": "Padahal",
+    "start": 1.5969,
+    "end": 1.8384,
+    "beat_id": "B1"
+  },
+  {
+    "word": "kamu",
+    "start": 1.8613,
+    "end": 1.9993,
+    "beat_id": "B1"
+  },
+  {
+    "word": "tidak",
+    "start": 2.0081,
+    "end": 2.1805,
+    "beat_id": "B1"
+  },
+  {
+    "word": "ngantuk",
+    "start": 2.194,
+    "end": 2.4355,
+    "beat_id": "B1"
+  },
+  {
+    "word": "sama",
+    "start": 2.4584,
+    "end": 2.5964,
+    "beat_id": "B1"
+  },
+  {
+    "word": "sekali.",
+    "start": 2.6052,
+    "end": 2.8466,
+    "beat_id": "B1"
+  },
+  {
+    "word": "Itu",
+    "start": 3.1066,
+    "end": 3.2212,
+    "beat_id": "B2"
+  },
+  {
+    "word": "kerja",
+    "start": 3.2268,
+    "end": 3.4177,
+    "beat_id": "B2"
+  },
+  {
+    "word": "neuron",
+    "start": 3.4338,
+    "end": 3.6629,
+    "beat_id": "B2"
+  },
+  {
+    "word": "cermin",
+    "start": 3.6841,
+    "end": 3.9133,
+    "beat_id": "B2"
+  },
+  {
+    "word": "di",
+    "start": 3.9345,
+    "end": 4.0145,
+    "beat_id": "B2"
+  },
+  {
+    "word": "otak,",
+    "start": 4.0113,
+    "end": 4.2023,
+    "beat_id": "B2"
+  },
+  {
+    "word": "yang",
+    "start": 4.2183,
+    "end": 4.3711,
+    "beat_id": "B2"
+  },
+  {
+    "word": "meniru",
+    "start": 4.3819,
+    "end": 4.611,
+    "beat_id": "B2"
+  },
+  {
+    "word": "gerakan",
+    "start": 4.6323,
+    "end": 4.8996,
+    "beat_id": "B2"
+  },
+  {
+    "word": "orang",
+    "start": 4.926,
+    "end": 5.117,
+    "beat_id": "B2"
+  },
+  {
+    "word": "di",
+    "start": 5.133,
+    "end": 5.213,
+    "beat_id": "B2"
+  },
+  {
+    "word": "sekitarmu.",
+    "start": 5.2098,
+    "end": 5.5917,
+    "beat_id": "B2"
+  },
+  {
+    "word": "Makin",
+    "start": 5.8517,
+    "end": 6.0262,
+    "beat_id": "B3"
+  },
+  {
+    "word": "dekat",
+    "start": 6.04,
+    "end": 6.2145,
+    "beat_id": "B3"
+  },
+  {
+    "word": "hubunganmu",
+    "start": 6.2283,
+    "end": 6.5772,
+    "beat_id": "B3"
+  },
+  {
+    "word": "dengan",
+    "start": 6.6148,
+    "end": 6.8242,
+    "beat_id": "B3"
+  },
+  {
+    "word": "orang",
+    "start": 6.8427,
+    "end": 7.0172,
+    "beat_id": "B3"
+  },
+  {
+    "word": "itu,",
+    "start": 7.031,
+    "end": 7.1706,
+    "beat_id": "B3"
+  },
+  {
+    "word": "makin",
+    "start": 7.1796,
+    "end": 7.3541,
+    "beat_id": "B3"
+  },
+  {
+    "word": "besar",
+    "start": 7.3679,
+    "end": 7.5424,
+    "beat_id": "B3"
+  },
+  {
+    "word": "peluang",
+    "start": 7.5562,
+    "end": 7.8005,
+    "beat_id": "B3"
+  },
+  {
+    "word": "kamu",
+    "start": 7.8238,
+    "end": 7.9634,
+    "beat_id": "B3"
+  },
+  {
+    "word": "ikut",
+    "start": 7.9724,
+    "end": 8.112,
+    "beat_id": "B3"
+  },
+  {
+    "word": "menguap.",
+    "start": 8.121,
+    "end": 8.4002,
+    "beat_id": "B3"
+  },
+  {
+    "word": "Bahkan",
+    "start": 8.6602,
+    "end": 8.8653,
+    "beat_id": "B4"
+  },
+  {
+    "word": "membaca",
+    "start": 8.8833,
+    "end": 9.1226,
+    "beat_id": "B4"
+  },
+  {
+    "word": "kata",
+    "start": 9.1453,
+    "end": 9.282,
+    "beat_id": "B4"
+  },
+  {
+    "word": "menguap",
+    "start": 9.2907,
+    "end": 9.53,
+    "beat_id": "B4"
+  },
+  {
+    "word": "saja",
+    "start": 9.5526,
+    "end": 9.6894,
+    "beat_id": "B4"
+  },
+  {
+    "word": "bisa",
+    "start": 9.698,
+    "end": 9.8348,
+    "beat_id": "B4"
+  },
+  {
+    "word": "memicu",
+    "start": 9.8435,
+    "end": 10.0486,
+    "beat_id": "B4"
+  },
+  {
+    "word": "otakmu",
+    "start": 10.0666,
+    "end": 10.2717,
+    "beat_id": "B4"
+  },
+  {
+    "word": "melakukannya",
+    "start": 10.2897,
+    "end": 10.6999,
+    "beat_id": "B4"
+  },
+  {
+    "word": "sekarang",
+    "start": 10.7459,
+    "end": 11.0194,
+    "beat_id": "B4"
+  },
+  {
+    "word": "juga.",
+    "start": 11.0467,
+    "end": 11.2177,
+    "beat_id": "B4"
+  },
+  {
+    "word": "Coba",
+    "start": 11.231,
+    "end": 11.3677,
+    "beat_id": "B4"
+  },
+  {
+    "word": "tahan",
+    "start": 11.3764,
+    "end": 11.5473,
+    "beat_id": "B4"
+  },
+  {
+    "word": "kalau",
+    "start": 11.5606,
+    "end": 11.7316,
+    "beat_id": "B4"
+  },
+  {
+    "word": "bisa.",
+    "start": 11.7449,
+    "end": 11.9158,
+    "beat_id": "B4"
+  },
+  {
+    "word": "Jadi",
+    "start": 12.1758,
+    "end": 12.3154,
+    "beat_id": "B5"
+  },
+  {
+    "word": "menguap",
+    "start": 12.3244,
+    "end": 12.5687,
+    "beat_id": "B5"
+  },
+  {
+    "word": "menular",
+    "start": 12.592,
+    "end": 12.8363,
+    "beat_id": "B5"
+  },
+  {
+    "word": "itu",
+    "start": 12.8596,
+    "end": 12.9642,
+    "beat_id": "B5"
+  },
+  {
+    "word": "tanda",
+    "start": 12.9686,
+    "end": 13.143,
+    "beat_id": "B5"
+  },
+  {
+    "word": "empati,",
+    "start": 13.1568,
+    "end": 13.4011,
+    "beat_id": "B5"
+  },
+  {
+    "word": "otakmu",
+    "start": 13.4244,
+    "end": 13.6338,
+    "beat_id": "B5"
+  },
+  {
+    "word": "peka",
+    "start": 13.6524,
+    "end": 13.7919,
+    "beat_id": "B5"
+  },
+  {
+    "word": "membaca",
+    "start": 13.801,
+    "end": 14.0452,
+    "beat_id": "B5"
+  },
+  {
+    "word": "perasaan",
+    "start": 14.0686,
+    "end": 14.3477,
+    "beat_id": "B5"
+  },
+  {
+    "word": "orang",
+    "start": 14.3758,
+    "end": 14.5503,
+    "beat_id": "B5"
+  },
+  {
+    "word": "lain.",
+    "start": 14.5641,
+    "end": 14.7386,
+    "beat_id": "B5"
+  }
+]
